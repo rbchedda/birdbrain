@@ -25,6 +25,7 @@ Owner: RBChedda. Tick these off in order. Anything that creates an Expo or Apple
 - [ ] `eas build --profile preview --platform ios`, then install on internal testers' devices.
 - [ ] `eas build --profile production --platform ios`. The build number auto-increments (`appVersionSource: remote` + `autoIncrement`).
 - [ ] `eas submit --profile production --platform ios`, then TestFlight internal group, then external group (beta review).
+- [ ] Tester invites and the unlisted invite page draft: see `docs/tester-distribution.md`. On iOS the `preview` profile is an ad hoc (UDID-registered) build; TestFlight needs the `production` (store) profile.
 - [ ] Device pass:
   - [ ] sign up / sign in / "Not now" guest flow
   - [ ] first saved hunt is held and saves after sign-in
